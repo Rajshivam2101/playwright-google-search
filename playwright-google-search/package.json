@@ -1,0 +1,15 @@
+{
+  "name": "playwright-google-search",
+  "version": "1.0.0",
+  "description": "Simple Playwright + TypeScript framework: search Amazon on Google and get the result title",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "typescript": "^5.5.0"
+  }
+}
